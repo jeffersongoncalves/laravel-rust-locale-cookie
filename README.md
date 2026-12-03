@@ -2,6 +2,10 @@
 
 # Laravel Rust Locale Cookie
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-locale-cookie?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-locale-cookie/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-locale-cookie/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-locale-cookie/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-locale-cookie?style=flat-square)](LICENSE.md)
+
 Cookie-based locale for [Laravel for Rust](https://laravel.com/rust). It provides:
 
 - a middleware that resolves each request's locale (cookie, then fallback; only supported values) into the request context;
