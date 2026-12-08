@@ -20,7 +20,7 @@ Rust port of [jeffersongoncalves/laravel-locale-cookie](https://github.com/jeffe
 
 ```toml
 [dependencies]
-laravel-rust-locale-cookie = { git = "https://github.com/jeffersongoncalves/laravel-rust-locale-cookie" }
+laravel-rust-locale-cookie = "0.2"
 ```
 
 ```rust
