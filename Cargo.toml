@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-locale-cookie"
+name = "jeffersongoncalves-laravel-rust-locale-cookie"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Cookie-based locale for Laravel for Rust: locale middleware, safe
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-locale-cookie"
 keywords = ["laravel", "locale", "i18n", "cookie", "middleware"]
+
+[lib]
+name = "laravel_rust_locale_cookie"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
